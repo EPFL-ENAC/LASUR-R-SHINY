@@ -1,8 +1,8 @@
 FROM httpd:2.4-trixie
 
-RUN apt -qy update \
-    && apt -qy upgrade \
-    && apt -qy install sed wget
+RUN apt-get -qy update \
+    && apt-get -qy upgrade \
+    && apt-get -qy install sed wget
 # build-essential ca-certificates \
 # apache2-dev libssl-dev libc-client-dev libkrb5-dev libpq-dev
 
